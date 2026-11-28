@@ -18,8 +18,16 @@
 # ESTOS SON DE EJEMPLO: reemplazalos por los de tu congregacion (el nombre
 # de la iglesia, los pastores, los lideres que se nombran seguido).
 nombres:
+  # ESTOS DOS SON DE EJEMPLO: reemplazalos por los de tu congregacion (el
+  # nombre de tu iglesia y los pastores que se nombran seguido).
   - Pastor Marcelo
   - Iglesia Cristiana
+  # Denominacionales: sirven en cualquier iglesia adventista. Sin la primera
+  # Whisper escribe "Iglesia Ventista"; sin la segunda, "escuela sagatica".
+  - Iglesia Adventista del Séptimo Día
+  - Escuela Sabática
+  - ADRA
+  - Ministerio Personal
   # Nombres de Dios: Whisper los destroza sin esto ("Dejiova" por "Jehova").
   - Jehová
   - Jesucristo
@@ -132,6 +140,11 @@ terminos:
     pt: aliança
     fr: alliance
     uk: завіт
+  escuela sabática:
+    en: Sabbath School
+    pt: Escola Sabatina
+    fr: École du Sabbat
+    uk: Суботня школа
 
 
 # Vocabulario con el que sesgar el RECONOCIMIENTO de voz (no la traduccion).
@@ -208,6 +221,11 @@ vocabulario:
   - arrepentimiento
   - Espíritu Santo
   - misericordia
+  # Salieron mal en cultos reales: "rey Akkad" por Acab, "Elias" sin tilde
+  # y "Universidad Adventista del Prata" por del Plata.
+  - Acab
+  - Elías
+  - Universidad Adventista del Plata
 
 
 # Instrucciones libres para el traductor. Aca va todo lo que no entra
